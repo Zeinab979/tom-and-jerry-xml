@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Tom And Jerry</string>
+    <string name="add_to_cart">Add to cart</string>
+    <string name="profile">Profile</string>
+    <string name="hi_jerry">Hi, Jerry 👋🏻</string>
+    <string name="which_tom_do_you_want_to_buy">Which Tom do you want to buy?</string>
+    <string name="electric_tom_pasta">Electric Tom pasta</string>
+    <string name="view_all">View All</string>
+    <string name="cheap_tom_section">Cheap tom section</string>
+    <string name="buy_1_tom_and_get_2_for_free_nadopt_tom_free_fail_free_n_guarantee">Buy 1 Tom and get 2 for free\nAdopt Tom! (Free Fail-Free\n Guarantee)</string>
+    <string name="filter">filter</string>
+    <string name="search_about_tom">Search about tom ...</string>
+    <string name="notification">notification</string>
+    <string name="sport_tom">Sport Tom</string>
+</resources>

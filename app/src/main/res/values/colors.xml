@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#03578A</color>
+    <color name="primary_dark">#226993</color>
+    <color name="secondary">#D0E5F0</color>
+    <color name="background">#EEF4F6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#1F1F1E</color>
+    <color name="outline">#969799</color>
+    <color name="on_primary">#00000000</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+    <color name="adopt_gradient_start">#FF03446A</color>
+    <color name="adopt_gradient_end">#FF0685D0</color>
+</resources>
